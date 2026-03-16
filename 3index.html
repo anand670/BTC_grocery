@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baghla Trading Co. [BTC] | Indian Kitchen Essentials Wholesale</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --btc-gold: #f7931a;
+            --dark-steel: #1e272e;
+            --light-grey: #f1f2f6;
+            --white: #ffffff;
+        }
+
+        body { font-family: 'Poppins', sans-serif; margin: 0; background-color: var(--light-grey); color: var(--dark-steel); scroll-behavior: smooth; }
+
+        /* Navigation */
+        nav { background: var(--dark-steel); padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; border-bottom: 2px solid var(--btc-gold); }
+        .logo-container { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+        .btc-icon { background: var(--btc-gold); color: white; width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 1.4rem; box-shadow: 0 0 15px rgba(247, 147, 26, 0.4); }
+        .logo-text { color: white; font-weight: 700; font-size: 1.2rem; }
+
+        /* Hero */
+        .hero { 
+            background: linear-gradient(45deg, rgba(30,39,46,0.9), rgba(30,39,46,0.8)), url('https://images.unsplash.com/photo-1534723452862-4c874018d66d?auto=format&fit=crop&w=1200&q=80'); 
+            background-size: cover; background-position: center; color: white; padding: 100px 10%; 
+        }
+        .hero h1 { font-size: 3rem; margin: 0; }
+        .hero span { color: var(--btc-gold); }
+
+        /* Contact Buttons */
+        .contact-bar { display: flex; gap: 15px; margin-top: 30px; flex-wrap: wrap; }
+        .action-btn { padding: 15px 25px; border-radius: 50px; text-decoration: none; font-weight: bold; display: flex; align-items: center; gap: 10px; transition: 0.3s; }
+        .btn-whatsapp { background: #25D366; color: white; }
+        .btn-phone { background: var(--btc-gold); color: white; }
+
+        /* Product Catalog */
+        .section { padding: 60px 10%; }
+        .section-title { text-align: center; margin-bottom: 40px; font-size: 2.2rem; font-weight: 700; }
+        .category-label { background: var(--dark-steel); color: var(--btc-gold); padding: 10px 20px; display: inline-block; border-radius: 5px; margin-bottom: 20px; font-weight: bold; }
+        
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin-bottom: 50px; }
+        .product-card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.05); border: 1px solid #eee; transition: 0.3s; }
+        .product-card:hover { transform: translateY(-5px); border-color: var(--btc-gold); }
+        .product-img { width: 100%; height: 200px; object-fit: cover; }
+        .product-info { padding: 20px; }
+        .product-info h3 { margin: 0 0 10px 0; font-size: 1.1rem; }
+        .product-info p { font-size: 0.85rem; color: #666; margin-bottom: 15px; }
+        .tag-row { display: flex; gap: 10px; }
+        .tag { font-size: 0.7rem; font-weight: bold; padding: 4px 8px; border-radius: 4px; text-transform: uppercase; }
+        .tag-wholesale { background: #fff4e5; color: #d35400; }
+        .tag-retail { background: #e8f5e9; color: #2e7d32; }
+
+        /* AI Help Desk */
+        .ai-trigger { position: fixed; bottom: 30px; right: 30px; background: var(--dark-steel); color: var(--btc-gold); padding: 15px 30px; border-radius: 50px; cursor: pointer; border: 2px solid var(--btc-gold); font-weight: bold; z-index: 2000; }
+        #ai-widget { position: fixed; bottom: 100px; right: 30px; width: 320px; background: white; border-radius: 20px; box-shadow: 0 15px 50px rgba(0,0,0,0.2); display: none; z-index: 2000; border: 1px solid var(--btc-gold); overflow: hidden; }
+        .ai-head { background: var(--dark-steel); color: var(--btc-gold); padding: 15px; font-weight: bold; }
+        .ai-chat { height: 200px; padding: 15px; overflow-y: auto; background: #f9f9f9; font-size: 0.85rem; }
+
+        footer { background: var(--dark-steel); color: #888; padding: 40px 10%; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo-container">
+            <div class="btc-icon">₿</div>
+            <div class="logo-text">BAGHLA TRADING CO.</div>
+        </a>
+        <div style="color:white; font-size: 0.9rem;">Wholesale & Retail Hub</div>
+    </nav>
+
+    <header class="hero">
+        <h1>Essential <span>Kitchen Trade</span><br>For Every Indian Home.</h1>
+        <p>From Sugar Bags to Gourmet Biscuits—BTC provides top-tier packed food essentials with bulk wholesale rates and retail availability.</p>
+        <div class="contact-bar">
+            <a href="https://wa.me/916283098880" class="action-btn btn-whatsapp">💬 Order on WhatsApp</a>
+            <a href="tel:6283098880" class="action-btn btn-phone">📞 Call: 6283098880</a>
+        </div>
+    </header>
+
+    <section class="section">
+        <h2 class="section-title">Our Distribution Catalog</h2>
+
+        <div class="category-label">Staples & Essentials</div>
+        <div class="gallery-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1585641753238-166299834220?auto=format&fit=crop&w=400" class="product-img">
+                <div class="product-info">
+                    <h3>Sugar Bags (Bulk & Small)</h3>
+                    <p>Refined, moisture-proof packed sugar.</p>
+                    <div class="tag-row"><span class="tag tag-wholesale">Wholesale</span><span class="tag tag-retail">Retail</span></div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1627485750592-9e9008f5912a?auto=format&fit=crop&w=400" class="product-img">
+                <div class="product-info">
+                    <h3>Premium Tea & Coffee</h3>
+                    <p>Loose tea bags and jar-packed coffee.</p>
+                    <div class="tag-row"><span class="tag tag-wholesale">Wholesale</span><span class="tag tag-retail">Retail</span></div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1615485242231-01f705786470?auto=format&fit=crop&w=400" class="product-img">
+                <div class="product-info">
+                    <h3>Edible Oils & Ghee</h3>
+                    <p>Mustard, Soy, and Refined oil tins/pouches.</p>
+                    <div class="tag-row"><span class="tag tag-wholesale">Wholesale</span></div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1626132646529-500637532537?auto=format&fit=crop&w=400" class="product-img">
+                <div class="product-info">
+                    <h3>Flour & Atta (Sealed)</h3>
+                    <p>Chakki fresh Atta in 5kg, 10kg, and 50kg bags.</p>
+                    <div class="tag-row"><span class="tag tag-wholesale">Wholesale</span><span class="tag tag-retail">Retail</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="category-label">Spices & Masalas</div>
+        <div class="gallery-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=400" class="product-img">
+                <div class="product-info">
+                    <h3>Ground Spices (Masala)</h3>
+                    <p>Turmeric, Chili, and Garam Masala packets.</p>
+                    <div class="tag-row"><span class="tag tag-wholesale">Wholesale</span><span class="tag tag-retail">Retail</span></div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1532336414038-cf19250c5757?auto=format&fit=crop&w=400" class="product-img">
+                <div class="product-info">
+                    <h3>Whole Spices</h3>
+                    <p>Premium Cumin, Cardamom, and Pepper.</p>
+                    <div class="tag-row"><span class="tag tag-wholesale">Wholesale</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="category-label">Snacks & Confectionery</div>
+        <div class="gallery-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=400" class="product-img">
+                <div class="product-info">
+                    <h3>Biscuits & Cookies</h3>
+                    <p>Bulk cases of domestic favorite biscuits.</p>
+                    <div class="tag-row"><span class="tag tag-wholesale">Wholesale</span><span class="tag tag-retail">Retail</span></div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1621939514649-280e2ee25f60?auto=format&fit=crop&w=400" class="product-img">
+                <div class="product-info">
+                    <h3>Packed Namkeen</h3>
+                    <p>Traditional Indian snacks in airtight packs.</p>
+                    <div class="tag-row"><span class="tag tag-retail">Retail</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="ai-trigger" onclick="toggleAI()">⚡ BTC AI HELPDESK</div>
+    <div id="ai-widget">
+        <div class="ai-head">BTC Virtual Assistant</div>
+        <div class="ai-chat" id="chat-content"><p>Hi! Ask me about bulk rates for Sugar, Oil, or Flour!</p></div>
+    </div>
+
+    <footer>
+        <p><strong>BAGHLA TRADING CO. [BTC]</strong></p>
+        <p>6283098880 | anandbaghla2003@gmail.com</p>
+        <p>&copy; 2026 BTC | Professional Grocery Distribution</p>
+    </footer>
+
+    <script>
+        function toggleAI() {
+            const w = document.getElementById('ai-widget');
+            w.style.display = (w.style.display === 'block') ? 'none' : 'block';
+        }
+    </script>
+</body>
+</html>
